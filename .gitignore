@@ -1,0 +1,99 @@
+# Environment Variables
+.env
+.env.local
+.env.*.local
+
+# Node Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Package Manager
+package-lock.json
+yarn.lock
+
+# IDE & Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+.vs/
+.vscode/settings.json
+
+# Build & Distribution
+dist/
+build/
+*.min.js
+*.min.css
+
+# Temporary Files
+*.tmp
+*.temp
+tmp/
+temp/
+
+# OS Generated Files
+Thumbs.db
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Coverage
+coverage/
+.nyc_output/
+
+# Cache
+.cache/
+.eslintcache
+
+# Production
+.next/
+out/
+
+# Testing
+test-results/
+.test-results/
+
+# Resume Files (Keep local, don't push)
+assets/Santhiya_V_Resume.*
+
+# Secret Files
+.secrets
+credentials.json
+api-keys.json
+
+# Backup Files
+*.bak
+*.backup
+*~
+
+# Database Files (if using local db)
+*.db
+*.sqlite
+*.sqlite3
+
+# Dependencies Lock Files (optional - uncomment if using package manager)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# Misc
+.prettierignore
+.eslintignore
+.env.example
+
+# Large Files
+*.psd
+*.zip
+*.rar
